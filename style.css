@@ -1,0 +1,26 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.controls {
+  margin: 10px 0;
+}
+
+button {
+  margin-right: 8px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+li {
+  margin: 5px 0;
+}
+
+.completed {
+  color: green;
+}
+
+.pending {
+  color: red;
+}
